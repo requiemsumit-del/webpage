@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IronForm - Gym Workouts and Perfect Variations</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="#home">IRON<span>FORM</span></a>
+    <nav><a href="#workouts">Workouts</a><a href="#split">Weekly plan</a><a href="#safety">Safety</a></nav>
+  </header>
+
+  <section class="hero" id="home">
+    <p class="tag">Gym workout guide</p>
+    <h1>Every muscle.<br><em>Every variation.</em> Done right.</h1>
+    <p>24 exercises across 6 muscle groups, with sets, reps, form cues and the mistakes to avoid.</p>
+    <a class="btn" href="#workouts">Explore workouts</a>
+  </section>
+
+  <main>
+  <section id="workouts">
+    <h2>Pick a muscle group</h2>
+    <input type="radio" name="group" id="chest" checked>
+    <input type="radio" name="group" id="back">
+    <input type="radio" name="group" id="shoulders">
+    <input type="radio" name="group" id="arms">
+    <input type="radio" name="group" id="legs">
+    <input type="radio" name="group" id="core">
+    <div class="tabs"><label for="chest">Chest</label><label for="back">Back</label><label for="shoulders">Shoulders</label><label for="arms">Arms</label><label for="legs">Legs</label><label for="core">Core</label></div>
+
+    <article class="panel chest">
+      <div class="intro">
+        <div>
+          <h3>Chest</h3>
+          <p>Pectorals, front shoulders, triceps</p>
+          <p class="best">Start with: <strong>Flat barbell bench press</strong></p>
+        </div>
+        <svg viewBox="0 0 200 130" role="img" aria-label="Flat barbell bench press illustration"><path class="gear" d="M20 112H180 M45 98H150 M60 98V112 M135 98V112 M62 38H108"/><path class="body" d="M75 88H125L148 90L156 112 M80 88L70 64L82 40 M80 88L98 66L90 40"/><circle class="head" cx="58" cy="86" r="10"/></svg>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <span class="target">Whole chest</span>
+          <h4>Flat barbell press</h4>
+          <p class="sets">4 x 6-8</p>
+          <p>Feet planted, shoulder blades pulled back, bar touches mid-chest.</p>
+          <p class="avoid"><b>Avoid:</b> Bouncing the bar off the chest.</p>
+        </div>
+        <div class="card">
+          <span class="target">Upper chest</span>
+          <h4>Incline dumbbell press</h4>
+          <p class="sets">3 x 8-10</p>
+          <p>Set the bench to 30-45 degrees and press up over the shoulders.</p>
+          <p class="avoid"><b>Avoid:</b> A bench so steep it becomes a shoulder press.</p>
+        </div>
+        <div class="card">
+          <span class="target">Lower chest</span>
+          <h4>Decline press</h4>
+          <p class="sets">3 x 8-10</p>
+          <p>Lock the legs in and lower to the bottom of the chest.</p>
+          <p class="avoid"><b>Avoid:</b> Lowering towards the neck.</p>
+        </div>
+        <div class="card">
+          <span class="target">Inner range</span>
+          <h4>Cable fly</h4>
+          <p class="sets">3 x 12-15</p>
+          <p>Soft elbows, move in a wide arc and squeeze for one second.</p>
+          <p class="avoid"><b>Avoid:</b> Bending the elbows into a press.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="panel back">
+      <div class="intro">
+        <div>
+          <h3>Back</h3>
+          <p>Lats, traps, rhomboids, lower back</p>
+          <p class="best">Start with: <strong>Pull-up</strong></p>
+        </div>
+        <svg viewBox="0 0 200 130" role="img" aria-label="Pull-up illustration"><path class="gear" d="M50 14H150 M100 122H100"/><path class="body" d="M100 58V88L86 104L90 122 M100 88L114 104L110 122 M100 58L74 40L70 15 M100 58L126 40L130 15"/><circle class="head" cx="100" cy="42" r="10"/></svg>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <span class="target">Lat width</span>
+          <h4>Pull-up</h4>
+          <p class="sets">4 x 6-10</p>
+          <p>Start from a full hang and drive the elbows down to the ribs.</p>
+          <p class="avoid"><b>Avoid:</b> Kicking and swinging for momentum.</p>
+        </div>
+        <div class="card">
+          <span class="target">Lat width</span>
+          <h4>Lat pulldown</h4>
+          <p class="sets">3 x 10-12</p>
+          <p>Lean back slightly and pull the bar to the upper chest.</p>
+          <p class="avoid"><b>Avoid:</b> Pulling the bar behind the neck.</p>
+        </div>
+        <div class="card">
+          <span class="target">Mid-back thickness</span>
+          <h4>Barbell row</h4>
+          <p class="sets">4 x 8-10</p>
+          <p>Hinge at the hips, keep a flat back, row to the lower ribs.</p>
+          <p class="avoid"><b>Avoid:</b> Rounding the lower back.</p>
+        </div>
+        <div class="card">
+          <span class="target">Mid-back</span>
+          <h4>Seated cable row</h4>
+          <p class="sets">3 x 10-12</p>
+          <p>Sit tall and squeeze the shoulder blades together.</p>
+          <p class="avoid"><b>Avoid:</b> Rocking the torso back and forth.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="panel shoulders">
+      <div class="intro">
+        <div>
+          <h3>Shoulders</h3>
+          <p>Front, side and rear deltoids</p>
+          <p class="best">Start with: <strong>Standing overhead press</strong></p>
+        </div>
+        <svg viewBox="0 0 200 130" role="img" aria-label="Standing overhead press illustration"><path class="gear" d="M55 20H145 M60 10V30 M140 10V30"/><path class="body" d="M100 52V86L88 104V122 M100 86L112 104V122 M100 56L76 48L78 22 M100 56L124 48L122 22"/><circle class="head" cx="100" cy="36" r="10"/></svg>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <span class="target">Front delts</span>
+          <h4>Overhead press</h4>
+          <p class="sets">4 x 6-8</p>
+          <p>Brace the core and glutes, press in a straight line over mid-foot.</p>
+          <p class="avoid"><b>Avoid:</b> Arching the lower back.</p>
+        </div>
+        <div class="card">
+          <span class="target">All three heads</span>
+          <h4>Arnold press</h4>
+          <p class="sets">3 x 8-10</p>
+          <p>Start palms facing you and rotate them outwards as you press.</p>
+          <p class="avoid"><b>Avoid:</b> Rushing the rotation.</p>
+        </div>
+        <div class="card">
+          <span class="target">Side delts</span>
+          <h4>Lateral raise</h4>
+          <p class="sets">3 x 12-15</p>
+          <p>Raise to shoulder height, leading with the elbows.</p>
+          <p class="avoid"><b>Avoid:</b> Swinging heavy dumbbells.</p>
+        </div>
+        <div class="card">
+          <span class="target">Rear delts</span>
+          <h4>Reverse fly</h4>
+          <p class="sets">3 x 12-15</p>
+          <p>Hinge forward and open the arms wide with soft elbows.</p>
+          <p class="avoid"><b>Avoid:</b> Shrugging the shoulders up.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="panel arms">
+      <div class="intro">
+        <div>
+          <h3>Arms</h3>
+          <p>Biceps, triceps, forearms</p>
+          <p class="best">Start with: <strong>Barbell curl</strong></p>
+        </div>
+        <svg viewBox="0 0 200 130" role="img" aria-label="Barbell curl illustration"><path class="gear" d="M58 66H82 M118 66H142"/><path class="body" d="M100 40V82L88 102V122 M100 82L112 102V122 M100 46L84 72L70 66 M100 46L116 72L130 66"/><circle class="head" cx="100" cy="24" r="10"/></svg>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <span class="target">Biceps</span>
+          <h4>Barbell curl</h4>
+          <p class="sets">3 x 8-10</p>
+          <p>Keep elbows at your sides and lower slowly.</p>
+          <p class="avoid"><b>Avoid:</b> Leaning back to lift the weight.</p>
+        </div>
+        <div class="card">
+          <span class="target">Forearm and brachialis</span>
+          <h4>Hammer curl</h4>
+          <p class="sets">3 x 10-12</p>
+          <p>Palms face each other through the whole rep.</p>
+          <p class="avoid"><b>Avoid:</b> Letting the elbows drift forward.</p>
+        </div>
+        <div class="card">
+          <span class="target">Triceps</span>
+          <h4>Triceps pushdown</h4>
+          <p class="sets">3 x 10-12</p>
+          <p>Upper arms stay still; straighten the elbows fully.</p>
+          <p class="avoid"><b>Avoid:</b> Pushing with body weight.</p>
+        </div>
+        <div class="card">
+          <span class="target">Triceps strength</span>
+          <h4>Close-grip bench press</h4>
+          <p class="sets">3 x 8-10</p>
+          <p>Hands about shoulder width, elbows tucked in.</p>
+          <p class="avoid"><b>Avoid:</b> Hands so close that the wrists hurt.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="panel legs">
+      <div class="intro">
+        <div>
+          <h3>Legs</h3>
+          <p>Quadriceps, hamstrings, glutes, calves</p>
+          <p class="best">Start with: <strong>Barbell back squat</strong></p>
+        </div>
+        <svg viewBox="0 0 200 130" role="img" aria-label="Barbell back squat illustration"><path class="gear" d="M55 48H145 M60 36V60 M140 36V60"/><path class="body" d="M96 50L82 82L116 88L104 120H118 M96 50L112 60L122 48"/><circle class="head" cx="100" cy="32" r="10"/></svg>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <span class="target">Quads and glutes</span>
+          <h4>Back squat</h4>
+          <p class="sets">4 x 6-8</p>
+          <p>Brace, sit between the hips, knees track over the toes.</p>
+          <p class="avoid"><b>Avoid:</b> Knees caving inwards.</p>
+        </div>
+        <div class="card">
+          <span class="target">Hamstrings and glutes</span>
+          <h4>Romanian deadlift</h4>
+          <p class="sets">3 x 8-10</p>
+          <p>Push the hips back with the bar close to the legs.</p>
+          <p class="avoid"><b>Avoid:</b> Turning it into a squat or rounding the back.</p>
+        </div>
+        <div class="card">
+          <span class="target">One leg at a time</span>
+          <h4>Walking lunge</h4>
+          <p class="sets">3 x 10 each</p>
+          <p>Long step, lower until the back knee is just off the floor.</p>
+          <p class="avoid"><b>Avoid:</b> Short steps that tip you forward.</p>
+        </div>
+        <div class="card">
+          <span class="target">Calves</span>
+          <h4>Standing calf raise</h4>
+          <p class="sets">4 x 12-15</p>
+          <p>Full stretch at the bottom, pause at the top.</p>
+          <p class="avoid"><b>Avoid:</b> Bouncing through half reps.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="panel core">
+      <div class="intro">
+        <div>
+          <h3>Core</h3>
+          <p>Abdominals, obliques, deep stabilisers</p>
+          <p class="best">Start with: <strong>Plank</strong></p>
+        </div>
+        <svg viewBox="0 0 200 130" role="img" aria-label="Plank illustration"><path class="gear" d="M20 112H180"/><path class="body" d="M62 80L112 92L166 108 M62 80L58 108H36"/><circle class="head" cx="46" cy="72" r="10"/></svg>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <span class="target">Stability</span>
+          <h4>Plank</h4>
+          <p class="sets">3 x 30-60 s</p>
+          <p>Elbows under shoulders, body in one straight line.</p>
+          <p class="avoid"><b>Avoid:</b> Hips sagging or piked up.</p>
+        </div>
+        <div class="card">
+          <span class="target">Lower abs</span>
+          <h4>Hanging knee raise</h4>
+          <p class="sets">3 x 10-12</p>
+          <p>Curl the pelvis up and lower with control.</p>
+          <p class="avoid"><b>Avoid:</b> Swinging the legs.</p>
+        </div>
+        <div class="card">
+          <span class="target">Upper abs</span>
+          <h4>Cable crunch</h4>
+          <p class="sets">3 x 12-15</p>
+          <p>Kneel and curl the ribs towards the hips.</p>
+          <p class="avoid"><b>Avoid:</b> Pulling with the arms.</p>
+        </div>
+        <div class="card">
+          <span class="target">Obliques</span>
+          <h4>Russian twist</h4>
+          <p class="sets">3 x 20</p>
+          <p>Lean back with a long spine and turn from the ribs.</p>
+          <p class="avoid"><b>Avoid:</b> Only moving the hands.</p>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section id="split">
+    <h2>A balanced weekly plan</h2>
+    <div class="scroll">
+      <table>
+        <tr><th>Day</th><th>Focus</th><th>Key lifts</th></tr>
+        <tr><td>Monday</td><td>Chest and triceps</td><td>Bench press, incline press, pushdown</td></tr>
+        <tr><td>Tuesday</td><td>Back and biceps</td><td>Pull-up, barbell row, curl</td></tr>
+        <tr><td>Wednesday</td><td>Rest</td><td>Light walk and stretching</td></tr>
+        <tr><td>Thursday</td><td>Legs</td><td>Squat, Romanian deadlift, lunge</td></tr>
+        <tr><td>Friday</td><td>Shoulders and core</td><td>Overhead press, lateral raise, plank</td></tr>
+        <tr><td>Saturday</td><td>Full body, light</td><td>One exercise per muscle group</td></tr>
+        <tr><td>Sunday</td><td>Rest</td><td>Sleep and recovery</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section id="safety">
+    <h2>Train safely</h2>
+    <div class="cards">
+      <div class="card"><h4>Warm up</h4><p>5-10 minutes of light cardio, then easy sets of your first lift.</p></div>
+      <div class="card"><h4>Form first</h4><p>Add weight only when every rep looks the same. Keep 1-3 reps in reserve.</p></div>
+      <div class="card"><h4>Use support</h4><p>Ask for a spotter or set safety bars for bench press and squat.</p></div>
+      <div class="card"><h4>Listen to pain</h4><p>Stop on sharp pain. See a doctor before starting if you have a health condition.</p></div>
+    </div>
+  </section>
+  </main>
+
+  <footer>IronForm &middot; Built with HTML and CSS only</footer>
+</body>
+</html>
